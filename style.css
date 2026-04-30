@@ -1,0 +1,132 @@
+:root {
+    --navy: #0d47a1;
+    --navy-dark: #002171;
+    --accent: #00b0ff;
+    --success: #2e7d32;
+    --error: #d32f2f;
+    --bg-body: #eceff1;
+    --text-main: #263238;
+    --white: #ffffff;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: 'Inter', 'Segoe UI', Roboto, sans-serif;
+    background-color: var(--bg-body);
+    color: var(--text-main);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.app-wrapper {
+    width: 100%;
+    max-width: 850px;
+    padding: 20px;
+}
+
+/* Cabeçalho superior */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.badge {
+    background: var(--navy);
+    color: white;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+h1 { font-size: 1.4rem; margin-top: 5px; color: var(--navy-dark); }
+
+.quiz-stats { font-weight: 600; color: var(--navy); }
+
+/* Card Principal */
+.quiz-card {
+    background: var(--white);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+/* Barra de progresso */
+.progress-container { background: #e0e0e0; height: 6px; width: 100%; }
+.progress-fill { 
+    background: var(--accent); 
+    height: 100%; 
+    width: 0%; 
+    transition: width 0.4s ease; 
+}
+
+/* Área da Pergunta */
+#quiz-screen { padding: 40px; }
+
+.question-header h2 {
+    font-size: 1.5rem;
+    line-height: 1.4;
+    margin-bottom: 35px; /* Mais espaçamento */
+    min-height: 80px;
+}
+
+/* Opções de Resposta */
+.options-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Espaçamento entre botões */
+    margin-bottom: 30px;
+}
+
+.options-stack button {
+    text-align: left;
+    padding: 18px 25px;
+    font-size: 1rem;
+    border: 1px solid #b0b0b0;
+    border-radius: 10px;
+    background: #fbfbfb;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.options-stack button:hover:not([disabled]) {
+    border-color: var(--accent);
+    background: #f0f9ff;
+    transform: translateX(5px);
+}
+
+/* Estados de feedback */
+.correct { background: #e8f5e9 !important; border-color: var(--success) !important; color: var(--success); font-weight: bold; }
+.wrong { background: #ffebee !important; border-color: var(--error) !important; color: var(--error); }
+
+/* Rodapé do Card */
+.footer-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #f0f0f0;
+    padding-top: 25px;
+}
+
+.btn-primary {
+    background: var(--navy);
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.hidden { display: none !important; }
+
+/* Tela de Resultado */
+.result-content { padding: 60px; text-align: center; }
+.icon-trophy { font-size: 4rem; margin-bottom: 20px; }
+.btn-outline { border: 2px solid var(--navy); color: var(--navy); padding: 10px 20px; border-radius: 6px; cursor: pointer; margin-top: 20px; }

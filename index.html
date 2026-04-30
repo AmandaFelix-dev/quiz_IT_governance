@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz COBIT 2019</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-wrapper">
+        <header class="main-header">
+            <div class="logo-area">
+                <span class="badge">COBIT 2019</span>
+                <h1>Certificação de Conhecimento</h1>
+            </div>
+            <div class="quiz-stats">
+                <span id="question-counter">Pergunta 0/0</span>
+            </div>
+        </header>
+
+        <main class="quiz-card">
+            <div class="progress-container">
+                <div id="progress-bar" class="progress-fill"></div>
+            </div>
+
+            <section id="quiz-screen">
+                <div class="question-header">
+                    <h2 id="question-text">Carregando pergunta...</h2>
+                </div>
+
+                <div id="options-container" class="options-stack">
+                    </div>
+
+                <div class="footer-actions">
+                    <div id="feedback-message"></div>
+                    <button id="next-btn" class="btn-primary hidden">Próxima Questão</button>
+                </div>
+            </section>
+
+            <section id="result-screen" class="hidden">
+                <div class="result-content">
+                    <div class="icon-trophy">🏆</div>
+                    <h2>Desempenho Final</h2>
+                    <p id="score-text"></p>
+                    <button class="btn-outline" onclick="location.reload()">Refazer Avaliação</button>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
