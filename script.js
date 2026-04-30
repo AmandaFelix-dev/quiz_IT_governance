@@ -1,6 +1,6 @@
 const questions = [
     {
-        question: "1. Segundo a Unidade 1, a Governança Corporativa de I&T (EGIT) visa equilibrar quais três pilares?",
+        question: "1. Segundo a Unidade 1, a Governança Corporativa de TI (EGIT) visa equilibrar quais três pilares?",
         options: ["Hardware, Software e Redes", "Realização de Benefícios, Otimização de Risco e de Recursos", "Vendas, Lucro e Marketing", "Custo, Prazo e Qualidade de Código"],
         answer: 1
     },
